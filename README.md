@@ -14,8 +14,8 @@ cd YOUR_REPO
 **2. (Optional) Create a virtual environment:**
 
 ```bash
-python -m venv venv
-source venv/bin/activate    # Windows: venv\Scripts\activate
+python -m venv .venv
+source .venv/bin/activate    # Windows: venv\Scripts\activate
 ```
 
 **3. Install dependencies:**
